@@ -1,0 +1,20 @@
+.next/
+node_modules/
+.env.local
+npm-debug.log*
+.DS_Store
+tsconfig.tsbuildinfo
+
+supabase/.temp/
+.vercel
+.env*
+
+# Plantilla sin credenciales
+!.env.local.example
+
+# Reportes y archivos locales
+output/
+outputs/
+.playwright-mcp/
+*.log
+coverage/

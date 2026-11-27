@@ -1,0 +1,39 @@
+{
+  "name": "ca-web",
+  "version": "1.0.0",
+  "private": true,
+  "engines": {
+    "node": ">=18.x"
+  },
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint",
+    "seed:emparejados": "node scripts/seed-emparejados.mjs",
+    "seed:collective": "node scripts/seed-ondie-collective.mjs",
+    "test:orders": "node scripts/test-order-endpoint.mjs",
+    "test:whatsapp": "node scripts/test-whatsapp-routing.mjs",
+    "test:orders:db": "python3 scripts/test-checkout-security.py",
+    "test:tenant": "node scripts/test-tenant-isolation.mjs"
+  },
+  "dependencies": {
+    "@phosphor-icons/react": "^2.1.10",
+    "@supabase/ssr": "^0.12.6",
+    "@supabase/supabase-js": "^2.116.0",
+    "@vercel/analytics": "^1.5.0",
+    "@vercel/speed-insights": "^1.2.0",
+    "next": "^15.5.25",
+    "react": "18.3.1",
+    "react-dom": "18.3.1"
+  },
+  "devDependencies": {
+    "@types/node": "^22.15.30",
+    "@types/react": "^18.3.23",
+    "@types/react-dom": "^18.3.7",
+    "typescript": "^5.8.3"
+  },
+  "overrides": {
+    "postcss": "8.5.28"
+  }
+}
